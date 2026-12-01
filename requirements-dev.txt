@@ -1,0 +1,3 @@
+-r requirements.txt
+ruff>=0.6.0
+ipykernel>=6.29  # ejecutar el notebook de analysis/

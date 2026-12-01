@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.ruff_cache/
+
+# datos de entrada y salida: pesados, solo se versionan las carpetas vacías
+data/*/*
+output/*
+!.gitkeep
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
